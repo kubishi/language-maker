@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "language-maker"
+version = "0.1.0"
+description = "Language maker monorepo with yaduha"
+requires-python = ">=3.9"
+
+dependencies = [
+    "yaduha @ file:///home/jared/projects/language-maker/yaduha",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black",
+    "isort",
+    "mypy",
+]
+languages = [
+    "yaduha-ovp @ file:///home/jared/projects/language-maker/yaduha-ovp",
+]
+all = [
+    "language-maker[dev,languages]",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py38", "py39", "py310", "py311", "py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 100

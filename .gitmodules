@@ -1,0 +1,6 @@
+[submodule "yaduha"]
+	path = yaduha
+	url = ./yaduha
+[submodule "yaduha-ovp"]
+	path = yaduha-ovp
+	url = ./yaduha-ovp
